@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { useAuth } from "@/contexts/auth-context";
 import { subscribeToGame } from "@/lib/firestore";
-import type { GameDoc, PriceEntry } from "@/types/game";
+import type { GameDoc, PriceEntry, PricePlatform } from "@/types/game";
 import PriceChart from "@/components/PriceChart";
 
 function formatDate(date?: Date) {
